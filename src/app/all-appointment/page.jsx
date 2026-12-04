@@ -14,7 +14,7 @@ const AllAppointmentPage = async ({ searchParams }) => {
         Find the right doctor for you.
       </p>
       <div className="flex justify-center items-center mt-5">
-        <Suspense fallback={<p>Loading...</p>}>
+        <Suspense fallback={<p>Loading....</p>}>
           <SearchBar></SearchBar>
         </Suspense>
       </div>
